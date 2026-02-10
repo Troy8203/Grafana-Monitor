@@ -20,6 +20,8 @@ services:
       - prometheus
     networks:
       - monitoring
+    volumes:
+      - ./grafana:/etc/grafana/provisioning
 
   node-exporter:
     image: quay.io/prometheus/node-exporter:latest
